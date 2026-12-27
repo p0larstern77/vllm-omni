@@ -16,6 +16,7 @@ from vllm_omni.diffusion.layers.qwen_select01_modulation import (
 )
 
 pytestmark = [pytest.mark.core_model, pytest.mark.diffusion]
+requires_cuda = pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA required")
 
 
 @pytest.mark.cpu
@@ -127,7 +128,7 @@ def test_qwen_select01_native_fallback_matches_reference(dtype: torch.dtype, bro
     torch.testing.assert_close(actual_gate, ref_gate, atol=0, rtol=0)
 
 
-@pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA required")
+@requires_cuda
 @pytest.mark.parametrize(
     ("dtype", "atol", "rtol"),
     [
@@ -167,7 +168,7 @@ def test_qwen_select01_triton_matches_reference(dtype: torch.dtype, atol: float,
     torch.testing.assert_close(actual_gate, ref_gate, atol=0, rtol=0)
 
 
-@pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA required")
+@requires_cuda
 @pytest.mark.parametrize(
     ("dtype", "atol", "rtol"),
     [
@@ -219,7 +220,7 @@ def test_qwen_select01_triton_matches_reference_for_structured_multi_batch_index
     torch.testing.assert_close(actual_gate, ref_gate, atol=0, rtol=0)
 
 
-@pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA required")
+@requires_cuda
 @pytest.mark.parametrize(
     ("dtype", "atol", "rtol"),
     [
@@ -259,7 +260,7 @@ def test_qwen_select01_triton_broadcasts_single_index_batch(dtype: torch.dtype, 
     torch.testing.assert_close(actual_gate, ref_gate, atol=0, rtol=0)
 
 
-@pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA required")
+@requires_cuda
 def test_qwen_select01_cuda_falls_back_without_triton(monkeypatch):
     device = torch.device("cuda:0")
     x, residual, residual_gate, mod_params, index = _make_inputs(2, 7, 256, torch.bfloat16, device)
@@ -297,3 +298,33 @@ def test_qwen_select01_cuda_falls_back_without_triton(monkeypatch):
     torch.testing.assert_close(actual_norm, ref_norm, atol=0, rtol=0)
     torch.testing.assert_close(actual_residual, ref_residual, atol=0, rtol=0)
     torch.testing.assert_close(actual_gate, ref_gate, atol=0, rtol=0)
+
+
+@requires_cuda
+@pytest.mark.parametrize("with_residual", [False, True])
+def test_qwen_select01_large_row_offsets(with_residual: bool):
+    if not qwen_select01_modulation.current_platform.is_cuda() or not qwen_select01_modulation.HAS_TRITON:
+        pytest.skip("Requires the CUDA Triton path")
+
+    hidden = 4096
+    boundary = (1 << 31) // hidden
+    index = torch.zeros((1, boundary + 1), dtype=torch.int64, device="cuda")
+    index[0, boundary] = 1
+    mod_params = torch.zeros((2, 3 * hidden), dtype=torch.bfloat16, device="cuda")
+    mod_params[1, 2 * hidden :] = 3
+    try:
+        x = mod_params.new_zeros((1, boundary + 1, hidden))
+        x[0, boundary, ::2] = -1
+        x[0, boundary, 1::2] = 1
+        if with_residual:
+            out, residual, gate = fused_residual_layernorm_select01(x, x, x, mod_params, index, 1e-6)
+        else:
+            out, gate = fused_layernorm_select01(x, mod_params, index, 1e-6)
+    except torch.OutOfMemoryError:
+        pytest.skip("Large-offset regression needs 4 GiB per full-size tensor")
+
+    assert torch.equal(out[0, -2:], x[0, -2:])
+    assert torch.equal(gate[0, -2:], mod_params[:, 2 * hidden :])
+    if with_residual:
+        tail = x[0, -2:]
+        assert torch.equal(residual[0, -2:], tail + tail * tail)
