@@ -1,0 +1,30 @@
+<checkout>/vllm_omni/version.py:55: RuntimeWarning: vLLM and vLLM-Omni appear to have mismatched major/minor versions:
+ --> vLLM-Omni version 0.1.dev1+g4b5fb0bb0
+ --> vLLM version 0.36.0
+This will likely cause compatibility issues.
+  warn_if_misaligned_vllm_version()
+NVIDIA GeForce RTX 5090 2.14.0+cu132 0.36.0 candidate
+cache hit cpu
+A (28, 36) replay True exact pixels + retained first OK
+cache hit cpu
+B (28, 36) replay True exact pixels + retained first OK
+cache hit cpu
+A (28, 36) replay True exact pixels + retained first OK
+cache hit cpu
+B (28, 36) replay True exact pixels + retained first OK
+C (32, 32) replay False exact pixels + retained first OK
+D (32, 32) replay False exact pixels + retained first OK
+capture cuda
+C (32, 32) replay True exact pixels + retained first OK
+cache hit cpu
+D (32, 32) replay True exact pixels + retained first OK
+cache hit cpu
+A (28, 36) replay True exact pixels + retained first OK
+cache hit cpu
+B (28, 36) replay True exact pixels + retained first OK
+USDT:2026-12-31 09:32:25 407898:407898 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-31 09:32:25 407898:407898 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{"width": 640, "height": 480, "grid": [28, 36], "frames": 32, "launches": 32, "median_us": 113.28273297597964, "rounds": [113.88183649008472, 112.90191362301509, 112.51162659997742, 113.56065670649211, 113.08276715377967, 112.93042994414766, 113.28273297597964, 114.47097330043714, 115.1292499465247], "bytes_per_frame": {"HtoD": 921600.0, "DtoD": 2430624.0}, "rgb_d2d": 0}
+USDT:2026-12-31 09:32:25 407898:407898 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-31 09:32:25 407898:407898 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{"width": 448, "height": 448, "grid": [32, 32], "frames": 32, "launches": 32, "median_us": 34.99062033370137, "rounds": [35.145500053962074, 34.91350061570605, 34.72259966656566, 36.88143643861016, 34.99062033370137, 35.12966679409146, 34.9544663913548, 35.024789782861866, 34.71247386187315], "bytes_per_frame": {"HtoD": 602112.0, "DtoD": 2408448.0}, "rgb_d2d": 0}
