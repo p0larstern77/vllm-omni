@@ -1,0 +1,256 @@
+/usr/local/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+2.10.0+cu128 5.27.0 NVIDIA GB10
+loaded model-00001-of-00016.safetensors 49 / 1064
+loaded model-00002-of-00016.safetensors 98 / 1064
+loaded model-00003-of-00016.safetensors 143 / 1064
+loaded model-00004-of-00016.safetensors 187 / 1064
+loaded model-00005-of-00016.safetensors 236 / 1064
+loaded model-00006-of-00016.safetensors 283 / 1064
+loaded model-00007-of-00016.safetensors 325 / 1064
+loaded model-00008-of-00016.safetensors 374 / 1064
+loaded model-00009-of-00016.safetensors 421 / 1064
+loaded model-00010-of-00016.safetensors 463 / 1064
+loaded model-00011-of-00016.safetensors 512 / 1064
+loaded model-00012-of-00016.safetensors 559 / 1064
+loaded model-00013-of-00016.safetensors 601 / 1064
+loaded model-00014-of-00016.safetensors 650 / 1064
+loaded model-00015-of-00016.safetensors 1022 / 1064
+loaded model-00016-of-00016.safetensors 1064 / 1064
+loaded all required tensors 69948280832
+binary_available True
+reuse False rows [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+reuse True rows [0, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+max_embedding_error 0.015625
+threshold 0.3
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+a 0 LISTEN 0.0004305570910219103 binary_listen
+a 1 LISTEN 2.510999053129126e-08 binary_listen
+a 2 LISTEN 7.194133289090132e-09 binary_listen
+a 3 LISTEN 1.9555681518568235e-08 binary_listen
+a 4 LISTEN 0.0001398220774717629 binary_listen
+a 5 LISTEN 7.48462334740907e-05 binary_listen
+a 6 LISTEN 0.03308597952127457 binary_listen
+a 7 LISTEN 6.825602838489431e-08 binary_listen
+a 8 LISTEN 1.855391076333035e-07 binary_listen
+a 9 LISTEN 9.23744991609965e-09 binary_listen
+a 10 LISTEN 2.646573848963385e-09 binary_listen
+a 11 LISTEN 1.7087563586315468e-09 binary_listen
+a 12 LISTEN 2.335593052293916e-09 binary_listen
+b 0 LISTEN 0.0004305570910219103 binary_listen
+b 1 LISTEN 2.7535692424862646e-05 binary_listen
+b 2 LISTEN 2.3823690753488336e-07 binary_listen
+reset 0 LISTEN 0.0004305570910219103 binary_listen
+reset 1 LISTEN 2.510999053129126e-08 binary_listen
+reset 2 LISTEN 7.194133289090132e-09 binary_listen
+reset 3 LISTEN 1.9555681518568235e-08 binary_listen
+reset 4 LISTEN 0.0001398220774717629 binary_listen
+reset 5 LISTEN 7.48462334740907e-05 binary_listen
+reset 6 LISTEN 0.03308597952127457 binary_listen
+reset 7 LISTEN 6.825602838489431e-08 binary_listen
+reset 8 LISTEN 1.855391076333035e-07 binary_listen
+reset 9 LISTEN 9.23744991609965e-09 binary_listen
+a 0 LISTEN 0.00048785717808641493 binary_listen
+a 1 LISTEN 7.194133289090132e-09 binary_listen
+a 2 LISTEN 2.646573848963385e-09 binary_listen
+a 3 LISTEN 2.335593052293916e-09 binary_listen
+a 4 LISTEN 4.539786823443137e-05 binary_listen
+a 5 LISTEN 6.144174221844878e-06 binary_listen
+a 6 LISTEN 0.01098694372922182 binary_listen
+a 7 LISTEN 3.4663264614209766e-07 binary_listen
+a 8 LISTEN 3.224186784223093e-08 binary_listen
+a 9 LISTEN 1.0467402056235642e-08 binary_listen
+a 10 LISTEN 3.3982678893096363e-09 binary_listen
+a 11 LISTEN 1.0364131775020269e-09 binary_listen
+a 12 LISTEN 2.061153470123145e-09 binary_listen
+b 0 LISTEN 0.00048785717808641493 binary_listen
+b 1 LISTEN 1.6701422282494605e-05 binary_listen
+b 2 LISTEN 2.2159490242756874e-08 binary_listen
+reset 0 LISTEN 0.00048785717808641493 binary_listen
+reset 1 LISTEN 1.1861120086109622e-08 binary_listen
+reset 2 LISTEN 1.4166087192180044e-09 binary_listen
+reset 3 LISTEN 7.734421103577915e-08 binary_listen
+reset 4 LISTEN 1.8925147742265835e-05 binary_listen
+reset 5 LISTEN 1.012999018712435e-05 binary_listen
+reset 6 LISTEN 0.01243165135383606 binary_listen
+reset 7 LISTEN 1.0467402056235642e-08 binary_listen
+reset 8 LISTEN 1.9555681518568235e-08 binary_listen
+reset 9 LISTEN 1.1861120086109622e-08 binary_listen
+{"threshold": 0.3, "off": {"a": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "b": {"decisions": ["LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "reset": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}}, "on": {"a": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "b": {"decisions": ["LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "reset": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}}, "match": true}
+threshold 0.5
+a 0 LISTEN 0.0004305570910219103 binary_listen
+a 1 LISTEN 2.510999053129126e-08 binary_listen
+a 2 LISTEN 7.194133289090132e-09 binary_listen
+a 3 LISTEN 1.9555681518568235e-08 binary_listen
+a 4 LISTEN 0.0001398220774717629 binary_listen
+a 5 LISTEN 7.48462334740907e-05 binary_listen
+a 6 LISTEN 0.03308597952127457 binary_listen
+a 7 LISTEN 6.825602838489431e-08 binary_listen
+a 8 LISTEN 1.855391076333035e-07 binary_listen
+a 9 LISTEN 9.23744991609965e-09 binary_listen
+a 10 LISTEN 2.646573848963385e-09 binary_listen
+a 11 LISTEN 1.7087563586315468e-09 binary_listen
+a 12 LISTEN 2.335593052293916e-09 binary_listen
+b 0 LISTEN 0.0004305570910219103 binary_listen
+b 1 LISTEN 2.7535692424862646e-05 binary_listen
+b 2 LISTEN 2.3823690753488336e-07 binary_listen
+reset 0 LISTEN 0.0004305570910219103 binary_listen
+reset 1 LISTEN 2.510999053129126e-08 binary_listen
+reset 2 LISTEN 7.194133289090132e-09 binary_listen
+reset 3 LISTEN 1.9555681518568235e-08 binary_listen
+reset 4 LISTEN 0.0001398220774717629 binary_listen
+reset 5 LISTEN 7.48462334740907e-05 binary_listen
+reset 6 LISTEN 0.03308597952127457 binary_listen
+reset 7 LISTEN 6.825602838489431e-08 binary_listen
+reset 8 LISTEN 1.855391076333035e-07 binary_listen
+reset 9 LISTEN 9.23744991609965e-09 binary_listen
+a 0 LISTEN 0.00048785717808641493 binary_listen
+a 1 LISTEN 7.194133289090132e-09 binary_listen
+a 2 LISTEN 2.646573848963385e-09 binary_listen
+a 3 LISTEN 2.335593052293916e-09 binary_listen
+a 4 LISTEN 4.539786823443137e-05 binary_listen
+a 5 LISTEN 6.144174221844878e-06 binary_listen
+a 6 LISTEN 0.01098694372922182 binary_listen
+a 7 LISTEN 3.4663264614209766e-07 binary_listen
+a 8 LISTEN 3.224186784223093e-08 binary_listen
+a 9 LISTEN 1.0467402056235642e-08 binary_listen
+a 10 LISTEN 3.3982678893096363e-09 binary_listen
+a 11 LISTEN 1.0364131775020269e-09 binary_listen
+a 12 LISTEN 2.061153470123145e-09 binary_listen
+b 0 LISTEN 0.00048785717808641493 binary_listen
+b 1 LISTEN 1.6701422282494605e-05 binary_listen
+b 2 LISTEN 2.2159490242756874e-08 binary_listen
+reset 0 LISTEN 0.00048785717808641493 binary_listen
+reset 1 LISTEN 1.1861120086109622e-08 binary_listen
+reset 2 LISTEN 1.4166087192180044e-09 binary_listen
+reset 3 LISTEN 7.734421103577915e-08 binary_listen
+reset 4 LISTEN 1.8925147742265835e-05 binary_listen
+reset 5 LISTEN 1.012999018712435e-05 binary_listen
+reset 6 LISTEN 0.01243165135383606 binary_listen
+reset 7 LISTEN 1.0467402056235642e-08 binary_listen
+reset 8 LISTEN 1.9555681518568235e-08 binary_listen
+reset 9 LISTEN 1.1861120086109622e-08 binary_listen
+{"threshold": 0.5, "off": {"a": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "b": {"decisions": ["LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "reset": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}}, "on": {"a": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "b": {"decisions": ["LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "reset": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}}, "match": true}
+threshold 0.1
+a 0 LISTEN 0.0004305570910219103 binary_listen
+a 1 LISTEN 2.510999053129126e-08 binary_listen
+a 2 LISTEN 7.194133289090132e-09 binary_listen
+a 3 LISTEN 1.9555681518568235e-08 binary_listen
+a 4 LISTEN 0.0001398220774717629 binary_listen
+a 5 LISTEN 7.48462334740907e-05 binary_listen
+a 6 LISTEN 0.03308597952127457 binary_listen
+a 7 LISTEN 6.825602838489431e-08 binary_listen
+a 8 LISTEN 1.855391076333035e-07 binary_listen
+a 9 LISTEN 9.23744991609965e-09 binary_listen
+a 10 LISTEN 2.646573848963385e-09 binary_listen
+a 11 LISTEN 1.7087563586315468e-09 binary_listen
+a 12 LISTEN 2.335593052293916e-09 binary_listen
+b 0 LISTEN 0.0004305570910219103 binary_listen
+b 1 LISTEN 2.7535692424862646e-05 binary_listen
+b 2 LISTEN 2.3823690753488336e-07 binary_listen
+reset 0 LISTEN 0.0004305570910219103 binary_listen
+reset 1 LISTEN 2.510999053129126e-08 binary_listen
+reset 2 LISTEN 7.194133289090132e-09 binary_listen
+reset 3 LISTEN 1.9555681518568235e-08 binary_listen
+reset 4 LISTEN 0.0001398220774717629 binary_listen
+reset 5 LISTEN 7.48462334740907e-05 binary_listen
+reset 6 LISTEN 0.03308597952127457 binary_listen
+reset 7 LISTEN 6.825602838489431e-08 binary_listen
+reset 8 LISTEN 1.855391076333035e-07 binary_listen
+reset 9 LISTEN 9.23744991609965e-09 binary_listen
+a 0 LISTEN 0.00048785717808641493 binary_listen
+a 1 LISTEN 7.194133289090132e-09 binary_listen
+a 2 LISTEN 2.646573848963385e-09 binary_listen
+a 3 LISTEN 2.335593052293916e-09 binary_listen
+a 4 LISTEN 4.539786823443137e-05 binary_listen
+a 5 LISTEN 6.144174221844878e-06 binary_listen
+a 6 LISTEN 0.01098694372922182 binary_listen
+a 7 LISTEN 3.4663264614209766e-07 binary_listen
+a 8 LISTEN 3.224186784223093e-08 binary_listen
+a 9 LISTEN 1.0467402056235642e-08 binary_listen
+a 10 LISTEN 3.3982678893096363e-09 binary_listen
+a 11 LISTEN 1.0364131775020269e-09 binary_listen
+a 12 LISTEN 2.061153470123145e-09 binary_listen
+b 0 LISTEN 0.00048785717808641493 binary_listen
+b 1 LISTEN 1.6701422282494605e-05 binary_listen
+b 2 LISTEN 2.2159490242756874e-08 binary_listen
+reset 0 LISTEN 0.00048785717808641493 binary_listen
+reset 1 LISTEN 1.1861120086109622e-08 binary_listen
+reset 2 LISTEN 1.4166087192180044e-09 binary_listen
+reset 3 LISTEN 7.734421103577915e-08 binary_listen
+reset 4 LISTEN 1.8925147742265835e-05 binary_listen
+reset 5 LISTEN 1.012999018712435e-05 binary_listen
+reset 6 LISTEN 0.01243165135383606 binary_listen
+reset 7 LISTEN 1.0467402056235642e-08 binary_listen
+reset 8 LISTEN 1.9555681518568235e-08 binary_listen
+reset 9 LISTEN 1.1861120086109622e-08 binary_listen
+{"threshold": 0.1, "off": {"a": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "b": {"decisions": ["LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "reset": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}}, "on": {"a": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "b": {"decisions": ["LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "reset": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN"], "first_speak": null}}, "match": true}
+threshold 0.01
+a 0 LISTEN 0.0004305570910219103 binary_listen
+a 1 LISTEN 2.510999053129126e-08 binary_listen
+a 2 LISTEN 7.194133289090132e-09 binary_listen
+a 3 LISTEN 1.9555681518568235e-08 binary_listen
+a 4 LISTEN 0.0001398220774717629 binary_listen
+a 5 LISTEN 7.48462334740907e-05 binary_listen
+a 6 SPEAK 0.03308597952127457 binary_speak
+a 7 SPEAK 0.9999756813049316 binary_locked_speak
+a 8 SPEAK 0.9999998807907104 binary_locked_speak
+a 9 SPEAK 0.9999998807907104 binary_locked_speak
+a 10 SPEAK 0.9999982118606567 binary_locked_speak
+a 11 SPEAK 1.0 binary_locked_speak
+a 12 SPEAK 1.0 binary_locked_speak
+b 0 LISTEN 0.0004305570910219103 binary_listen
+b 1 LISTEN 2.7535692424862646e-05 binary_listen
+b 2 LISTEN 2.3823690753488336e-07 binary_listen
+reset 0 LISTEN 0.0004305570910219103 binary_listen
+reset 1 LISTEN 2.510999053129126e-08 binary_listen
+reset 2 LISTEN 7.194133289090132e-09 binary_listen
+reset 3 LISTEN 1.9555681518568235e-08 binary_listen
+reset 4 LISTEN 0.0001398220774717629 binary_listen
+reset 5 LISTEN 7.48462334740907e-05 binary_listen
+reset 6 SPEAK 0.03308597952127457 binary_speak
+reset 7 SPEAK 0.9999756813049316 binary_locked_speak
+reset 8 SPEAK 0.9999998807907104 binary_locked_speak
+reset 9 SPEAK 0.9999998807907104 binary_locked_speak
+a 0 LISTEN 0.00048785717808641493 binary_listen
+a 1 LISTEN 7.194133289090132e-09 binary_listen
+a 2 LISTEN 2.646573848963385e-09 binary_listen
+a 3 LISTEN 2.335593052293916e-09 binary_listen
+a 4 LISTEN 4.539786823443137e-05 binary_listen
+a 5 LISTEN 6.144174221844878e-06 binary_listen
+a 6 SPEAK 0.01098694372922182 binary_speak
+a 7 SPEAK 0.9999934434890747 binary_locked_speak
+a 8 SPEAK 1.0 binary_locked_speak
+a 9 SPEAK 0.9999998807907104 binary_locked_speak
+a 10 SPEAK 0.9999822378158569 binary_locked_speak
+a 11 LISTEN 6.962256520637311e-06 binary_listen
+a 12 LISTEN 1.012999018712435e-05 binary_listen
+b 0 LISTEN 0.00048785717808641493 binary_listen
+b 1 LISTEN 1.6701422282494605e-05 binary_listen
+b 2 LISTEN 2.2159490242756874e-08 binary_listen
+reset 0 LISTEN 0.00048785717808641493 binary_listen
+reset 1 LISTEN 1.1861120086109622e-08 binary_listen
+reset 2 LISTEN 1.4166087192180044e-09 binary_listen
+reset 3 LISTEN 7.734421103577915e-08 binary_listen
+reset 4 LISTEN 1.8925147742265835e-05 binary_listen
+reset 5 LISTEN 1.012999018712435e-05 binary_listen
+reset 6 SPEAK 0.01243165135383606 binary_speak
+reset 7 SPEAK 0.9999926090240479 binary_locked_speak
+reset 8 SPEAK 1.0 binary_locked_speak
+reset 9 SPEAK 0.9999998807907104 binary_locked_speak
+{"threshold": 0.01, "off": {"a": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "SPEAK", "SPEAK", "SPEAK", "SPEAK", "SPEAK", "SPEAK", "SPEAK"], "first_speak": 6}, "b": {"decisions": ["LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "reset": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "SPEAK", "SPEAK", "SPEAK", "SPEAK"], "first_speak": 6}}, "on": {"a": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "SPEAK", "SPEAK", "SPEAK", "SPEAK", "SPEAK", "LISTEN", "LISTEN"], "first_speak": 6}, "b": {"decisions": ["LISTEN", "LISTEN", "LISTEN"], "first_speak": null}, "reset": {"decisions": ["LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "LISTEN", "SPEAK", "SPEAK", "SPEAK", "SPEAK"], "first_speak": 6}}, "match": false}
+Traceback (most recent call last):
+  File "/job/replay.py", line 223, in <module>
+    run()
+  File "/usr/local/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/job/replay.py", line 219, in run
+    assert all(matches)
+           ^^^^^^^^^^^^
+AssertionError
